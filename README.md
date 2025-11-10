@@ -1,2 +1,7 @@
-# UTS2025_tugas_program_laporan_penjualan_harian
-Dokumentasi Tugas program laporan penjualan harian Muhammad farqhad dhiya al hannan NPM:2510017514006 
+requirement:
+- python file
+- visual studio code
+running code:
+- python.file.py
+screenshot file:
+<img width="1919" height="1199" alt="image" src="https://github.com/user-attachments/assets/7109663f-a42c-4a9e-b520-2967eb346050" />
